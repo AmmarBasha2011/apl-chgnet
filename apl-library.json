@@ -1,0 +1,20 @@
+{
+  "name": "chgnet",
+  "package": "chgnet",
+  "version": "1.0.0",
+  "title": "مكتبة chgnet — مكتبة chgnet للغة APL للغة APL",
+  "description": "مكتبة chgnet للغة APL. كلمات عربية للغة APL تلف حزمة chgnet.",
+  "entry": "chgnet_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "chgnet"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "chgnet"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-chgnet"
+}
